@@ -1,0 +1,8 @@
+.idea/
+Data/
+data/
+*.csv
+*.mat
+venv/
+__pycache__/
+.idea/
